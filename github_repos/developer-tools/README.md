@@ -35,6 +35,8 @@
 | 11 | **Vercel** | [vercel/vercel](https://github.com/vercel/vercel) | Official CLI for Vercel, enabling instant preview deployments and local development | [vercel.md](vercel.md) |
 | 12 | **Onyx** | [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | Open-source enterprise GenAI, AI search, RAG & workplace knowledge platform | [onyx.md](onyx.md) |
 | 13 | **Scrapling** | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Undetectable, adaptive web scraping & crawling library with self-healing selectors | [scrapling.md](scrapling.md) |
+| 14 | **Lenis** | [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | Modern, high-performance native-based smooth scroll library for WebGL & GSAP | [lenis.md](lenis.md) |
+| 15 | **OpenSEO** | [every-app/open-seo](https://github.com/every-app/open-seo) | Open-source Semrush/Ahrefs alternative with MCP server & agent skills | [open-seo.md](open-seo.md) |
 
 ---
 

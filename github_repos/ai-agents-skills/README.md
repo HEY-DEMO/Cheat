@@ -54,6 +54,13 @@
 | 30 | **Cloudflare Security Audit** | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Adversarial multi-agent security auditing and vulnerability verification skill | [security-audit-skill.md](security-audit-skill.md) |
 | 31 | **Ruflo** | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | Enterprise multi-agent orchestration harness, swarms, adaptive memory & console for Claude Code | [ruflo.md](ruflo.md) |
 | 32 | **Elephant-Goldfish Model** | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Spec-driven, design-first development framework & zero-context review skills for AI agents | [elephant-goldfish-model.md](elephant-goldfish-model.md) |
+| 33 | **LearnHarness** | [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) | Agent harness for learning difficult things with diagnostic mapping & knowledge graphs | [learnharness.md](learnharness.md) |
+| 34 | **Kubai Icons** | [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | Agent skill generating cohesive animated SVG icons with 2,800+ React/Vue/SVG assets | [kubai-icons.md](kubai-icons.md) |
+| 35 | **i-have-adhd** | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | High-focus coding assistant skill eliminating conversational filler for action-first outputs | [i-have-adhd.md](i-have-adhd.md) |
+| 36 | **No AI Slop** | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | Purges 20+ patterns of AI slop, false dichotomies, and robotic phrasing from text | [no-ai-slop.md](no-ai-slop.md) |
+| 37 | **book-to-skill** | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turns technical books & PDFs into open-standard agent skills saving 24×–51× tokens | [book-to-skill.md](book-to-skill.md) |
+| 38 | **AI Job Search** | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | Autonomous career framework for Claude Code: scraping, ranking, LaTeX CVs & interview prep | [ai-job-search.md](ai-job-search.md) |
+| 39 | **Strix** | [usestrix/strix](https://github.com/usestrix/strix) | Autonomous AI pentesting agent framework executing dynamic exploits & validated PoCs | [strix.md](strix.md) |
 
 ---
 

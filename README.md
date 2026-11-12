@@ -213,8 +213,10 @@ python scripts/validate-index.py
     │   ├── README.md
     │   ├── agency-agents.md
     │   ├── agent-skills.md
+    │   ├── ai-job-search.md
     │   ├── andrej-karpathy-skills.md
     │   ├── awesome-claude-code.md
+    │   ├── book-to-skill.md
     │   ├── chisle.md
     │   ├── claude-code-best-practice.md
     │   ├── claude-code-system-prompts.md
@@ -229,8 +231,12 @@ python scripts/validate-index.py
     │   ├── hallmark.md
     │   ├── headroom.md
     │   ├── hyperresearch.md
+    │   ├── i-have-adhd.md
+    │   ├── kubai-icons.md
     │   ├── last30days-skill.md
+    │   ├── learnharness.md
     │   ├── mattpocock-skills.md
+    │   ├── no-ai-slop.md
     │   ├── pentagi.md
     │   ├── ponytail.md
     │   ├── ralph.md
@@ -239,6 +245,7 @@ python scripts/validate-index.py
     │   ├── ruflo.md
     │   ├── security-audit-skill.md
     │   ├── skillspector.md
+    │   ├── strix.md
     │   ├── superpowers.md
     │   ├── ui-skills.md
     │   ├── ui-ux-pro-max-skill.md
@@ -258,9 +265,11 @@ python scripts/validate-index.py
     │   ├── gitleaks.md
     │   ├── harper.md
     │   ├── kanbn.md
+    │   ├── lenis.md
     │   ├── needle.md
     │   ├── omniroute.md
     │   ├── onyx.md
+    │   ├── open-seo.md
     │   ├── scrapling.md
     │   ├── the-book-of-secret-knowledge.md
     │   └── vercel.md
@@ -276,6 +285,7 @@ python scripts/validate-index.py
     └── media-productivity/
         ├── README.md
         ├── cap.md
+        ├── dossier.md
         ├── excalidraw.md
         ├── fish-speech.md
         ├── handy.md

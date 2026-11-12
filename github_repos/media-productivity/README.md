@@ -31,6 +31,7 @@
 | 7 | **Open Notebook** | [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | Open-source, self-hosted NotebookLM alternative with multi-LLM support | [open-notebook.md](open-notebook.md) |
 | 8 | **Penpot** | [penpot/penpot](https://github.com/penpot/penpot) | Open-source design and prototyping platform built on web standards (SVG, CSS Grid) | [penpot.md](penpot.md) |
 | 9 | **Upscayl** | [upscayl/upscayl](https://github.com/upscayl/upscayl) | Free and open-source AI image upscaler powered by deep learning models | [upscayl.md](upscayl.md) |
+| 10 | **Dossier** | [AienTech/dossier](https://github.com/AienTech/dossier) | Self-hosted, privacy-first career management platform & Claude MCP resume builder | [dossier.md](dossier.md) |
 
 ---
 

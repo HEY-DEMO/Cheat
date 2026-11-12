@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![Category](https://img.shields.io/badge/Category-GitHub_Repos-blueviolet.svg)](#-categories)
 
-**Curated collection of 65 noteworthy open-source GitHub repositories organized into specialized domain categories.**
+**Curated collection of 75 noteworthy open-source GitHub repositories organized into specialized domain categories.**
 
 [Free Tools](../tools/free/README.md) · [Root Index](../README.md)
 
@@ -22,10 +22,10 @@
 
 | # | Category | Description | Count | Path |
 |---|---|---|---|---|
-| 1 | **🤖 AI Agents & Skills** | AI coding agents, skill frameworks, memory systems, and autonomous agent loops. | `32 repos` | [ai-agents-skills/](ai-agents-skills/README.md) |
-| 2 | **🛠️ Developer Tools & Infrastructure** | Developer utilities, runtimes, analytics, gateways, and CLI suites. | `13 repos` | [developer-tools/](developer-tools/README.md) |
+| 1 | **🤖 AI Agents & Skills** | AI coding agents, skill frameworks, memory systems, and autonomous agent loops. | `39 repos` | [ai-agents-skills/](ai-agents-skills/README.md) |
+| 2 | **🛠️ Developer Tools & Infrastructure** | Developer utilities, runtimes, analytics, gateways, and CLI suites. | `15 repos` | [developer-tools/](developer-tools/README.md) |
 | 3 | **📚 Learning & Computer Science** | Computer science study plans, algorithm collections, system design primers, career roadmaps, and project tutorials. | `7 repos` | [learning-resources/](learning-resources/README.md) |
-| 4 | **🎨 Media & Productivity** | Audio tools, speech-to-text/TTS, design platforms, image upscaling, and self-hosted notebooks. | `9 repos` | [media-productivity/](media-productivity/README.md) |
+| 4 | **🎨 Media & Productivity** | Audio tools, speech-to-text/TTS, design platforms, image upscaling, and self-hosted notebooks. | `10 repos` | [media-productivity/](media-productivity/README.md) |
 | 5 | **📋 Curated Lists & Resources** | Master awesome lists, public API directories, language ecosystem catalogs, and free programming books. | `4 repos` | [curated-lists/](curated-lists/README.md) |
 
 ---
@@ -68,6 +68,13 @@
 | 30 | **Cloudflare Security Audit** | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Adversarial multi-agent security auditing and vulnerability verification skill | [Cloudflare Security Audit](ai-agents-skills/security-audit-skill.md) |
 | 31 | **Ruflo** | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | Enterprise multi-agent orchestration harness, swarms, adaptive memory & console for Claude Code | [Ruflo](ai-agents-skills/ruflo.md) |
 | 32 | **Elephant-Goldfish Model** | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Spec-driven, design-first development framework & zero-context review skills for AI agents | [Elephant-Goldfish Model](ai-agents-skills/elephant-goldfish-model.md) |
+| 33 | **LearnHarness** | [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) | Agent harness for learning difficult things with diagnostic mapping & knowledge graphs | [LearnHarness](ai-agents-skills/learnharness.md) |
+| 34 | **Kubai Icons** | [kubai087/kubai-icons](https://github.com/kubai087/kubai-icons) | Agent skill generating cohesive animated SVG icons with 2,800+ React/Vue/SVG assets | [Kubai Icons](ai-agents-skills/kubai-icons.md) |
+| 35 | **i-have-adhd** | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | High-focus coding assistant skill eliminating conversational filler for action-first outputs | [i-have-adhd](ai-agents-skills/i-have-adhd.md) |
+| 36 | **No AI Slop** | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | Purges 20+ patterns of AI slop, false dichotomies, and robotic phrasing from text | [No AI Slop](ai-agents-skills/no-ai-slop.md) |
+| 37 | **book-to-skill** | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turns technical books & PDFs into open-standard agent skills saving 24×–51× tokens | [book-to-skill](ai-agents-skills/book-to-skill.md) |
+| 38 | **AI Job Search** | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | Autonomous career framework for Claude Code: scraping, ranking, LaTeX CVs & interview prep | [AI Job Search](ai-agents-skills/ai-job-search.md) |
+| 39 | **Strix** | [usestrix/strix](https://github.com/usestrix/strix) | Autonomous AI pentesting agent framework executing dynamic exploits & validated PoCs | [Strix](ai-agents-skills/strix.md) |
 
 ### 🛠️ Developer Tools & Infrastructure
 
@@ -86,6 +93,8 @@
 | 11 | **Vercel** | [vercel/vercel](https://github.com/vercel/vercel) | Official CLI for Vercel, enabling instant preview deployments and local development | [Vercel](developer-tools/vercel.md) |
 | 12 | **Onyx** | [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | Open-source enterprise GenAI, AI search, RAG & workplace knowledge platform | [Onyx](developer-tools/onyx.md) |
 | 13 | **Scrapling** | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Undetectable, adaptive web scraping & crawling library with self-healing selectors | [Scrapling](developer-tools/scrapling.md) |
+| 14 | **Lenis** | [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | Modern, high-performance native-based smooth scroll library for WebGL & GSAP | [Lenis](developer-tools/lenis.md) |
+| 15 | **OpenSEO** | [every-app/open-seo](https://github.com/every-app/open-seo) | Open-source Semrush/Ahrefs alternative with MCP server & agent skills | [OpenSEO](developer-tools/open-seo.md) |
 
 ### 📚 Learning & Computer Science
 
@@ -112,6 +121,7 @@
 | 7 | **Open Notebook** | [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | Open-source, self-hosted NotebookLM alternative with multi-LLM support | [Open Notebook](media-productivity/open-notebook.md) |
 | 8 | **Penpot** | [penpot/penpot](https://github.com/penpot/penpot) | Open-source design and prototyping platform built on web standards (SVG, CSS Grid) | [Penpot](media-productivity/penpot.md) |
 | 9 | **Upscayl** | [upscayl/upscayl](https://github.com/upscayl/upscayl) | Free and open-source AI image upscaler powered by deep learning models | [Upscayl](media-productivity/upscayl.md) |
+| 10 | **Dossier** | [AienTech/dossier](https://github.com/AienTech/dossier) | Self-hosted, privacy-first career management platform & Claude MCP resume builder | [Dossier](media-productivity/dossier.md) |
 
 ### 📋 Curated Lists & Resources
 
