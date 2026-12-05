@@ -61,6 +61,9 @@
 | 37 | **book-to-skill** | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turns technical books & PDFs into open-standard agent skills saving 24×–51× tokens | [book-to-skill.md](book-to-skill.md) |
 | 38 | **AI Job Search** | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | Autonomous career framework for Claude Code: scraping, ranking, LaTeX CVs & interview prep | [ai-job-search.md](ai-job-search.md) |
 | 39 | **Strix** | [usestrix/strix](https://github.com/usestrix/strix) | Autonomous AI pentesting agent framework executing dynamic exploits & validated PoCs | [strix.md](strix.md) |
+| 40 | **Awesome LLM Apps** | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ open-source AI agents, installable agent skills, multi-agent teams & RAG apps | [awesome-llm-apps.md](awesome-llm-apps.md) |
+| 41 | **awesome-gamedev-agent-skills** | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 79 game-dev Agent Skills & router across 12 engines (Godot, Unity, Unreal, Roblox, three.js, Phaser) | [awesome-gamedev-agent-skills.md](awesome-gamedev-agent-skills.md) |
+| 42 | **Emil Kowalski's Skills** | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 20 design-engineering & UI animation skills built from Vercel and Linear experience | [emilkowalski-skills.md](emilkowalski-skills.md) |
 
 ---
 

@@ -216,6 +216,8 @@ python scripts/validate-index.py
     │   ├── ai-job-search.md
     │   ├── andrej-karpathy-skills.md
     │   ├── awesome-claude-code.md
+    │   ├── awesome-gamedev-agent-skills.md
+    │   ├── awesome-llm-apps.md
     │   ├── book-to-skill.md
     │   ├── chisle.md
     │   ├── claude-code-best-practice.md
@@ -224,6 +226,7 @@ python scripts/validate-index.py
     │   ├── crewai.md
     │   ├── diagram-design.md
     │   ├── elephant-goldfish-model.md
+    │   ├── emilkowalski-skills.md
     │   ├── everything-claude-code.md
     │   ├── graft.md
     │   ├── graphify.md

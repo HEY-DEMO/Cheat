@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![Category](https://img.shields.io/badge/Category-GitHub_Repos-blueviolet.svg)](#-categories)
 
-**Curated collection of 75 noteworthy open-source GitHub repositories organized into specialized domain categories.**
+**Curated collection of 78 noteworthy open-source GitHub repositories organized into specialized domain categories.**
 
 [Free Tools](../tools/free/README.md) · [Root Index](../README.md)
 
@@ -22,7 +22,7 @@
 
 | # | Category | Description | Count | Path |
 |---|---|---|---|---|
-| 1 | **🤖 AI Agents & Skills** | AI coding agents, skill frameworks, memory systems, and autonomous agent loops. | `39 repos` | [ai-agents-skills/](ai-agents-skills/README.md) |
+| 1 | **🤖 AI Agents & Skills** | AI coding agents, skill frameworks, memory systems, and autonomous agent loops. | `42 repos` | [ai-agents-skills/](ai-agents-skills/README.md) |
 | 2 | **🛠️ Developer Tools & Infrastructure** | Developer utilities, runtimes, analytics, gateways, and CLI suites. | `15 repos` | [developer-tools/](developer-tools/README.md) |
 | 3 | **📚 Learning & Computer Science** | Computer science study plans, algorithm collections, system design primers, career roadmaps, and project tutorials. | `7 repos` | [learning-resources/](learning-resources/README.md) |
 | 4 | **🎨 Media & Productivity** | Audio tools, speech-to-text/TTS, design platforms, image upscaling, and self-hosted notebooks. | `10 repos` | [media-productivity/](media-productivity/README.md) |
@@ -75,6 +75,9 @@
 | 37 | **book-to-skill** | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turns technical books & PDFs into open-standard agent skills saving 24×–51× tokens | [book-to-skill](ai-agents-skills/book-to-skill.md) |
 | 38 | **AI Job Search** | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | Autonomous career framework for Claude Code: scraping, ranking, LaTeX CVs & interview prep | [AI Job Search](ai-agents-skills/ai-job-search.md) |
 | 39 | **Strix** | [usestrix/strix](https://github.com/usestrix/strix) | Autonomous AI pentesting agent framework executing dynamic exploits & validated PoCs | [Strix](ai-agents-skills/strix.md) |
+| 40 | **Awesome LLM Apps** | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ open-source AI agents, installable agent skills, multi-agent teams & RAG apps | [Awesome LLM Apps](ai-agents-skills/awesome-llm-apps.md) |
+| 41 | **awesome-gamedev-agent-skills** | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 79 game-dev Agent Skills & router across 12 engines (Godot, Unity, Unreal, Roblox, three.js, Phaser) | [awesome-gamedev-agent-skills](ai-agents-skills/awesome-gamedev-agent-skills.md) |
+| 42 | **Emil Kowalski's Skills** | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 20 design-engineering & UI animation skills built from Vercel and Linear experience | [Emil Kowalski's Skills](ai-agents-skills/emilkowalski-skills.md) |
 
 ### 🛠️ Developer Tools & Infrastructure
 
